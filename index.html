@@ -1,0 +1,1110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Ultimate 2-Day Tokyo Culture & Survival Bible</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --black:#090909;--off-white:#f5f2ed;--red:#c8321a;--red-dark:#8f1f0c;
+  --gold:#c9a84c;--gold-light:#e8cc7e;--gray-mid:#777;--gray-dim:#3a3a3a;
+  --mono:'Space Mono',monospace;--serif:'DM Serif Display',serif;
+  --sans:'Inter',sans-serif;--display:'Bebas Neue',sans-serif;
+}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--off-white);font-family:var(--sans);font-size:16px;line-height:1.7;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");pointer-events:none;z-index:0;opacity:.35}
+section,header,footer,.ticker-wrap{position:relative;z-index:1}
+.container{max-width:960px;margin:0 auto;padding:0 2rem}
+
+.tag{display:inline-block;font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold);padding:4px 10px;border-radius:2px}
+.red-line{display:block;width:48px;height:3px;background:var(--red);margin:1.2rem 0}
+.section-label{font-family:var(--mono);font-size:10px;letter-spacing:.15em;color:var(--gray-mid);text-transform:uppercase;margin-bottom:.6rem;display:block}
+h2.section-title{font-family:var(--display);font-size:clamp(34px,6vw,62px);line-height:.95;color:var(--off-white);margin-bottom:.5rem}
+h2.section-title em{font-family:var(--serif);font-style:italic;color:var(--gold-light)}
+
+.pill{display:inline-block;font-family:var(--mono);font-size:9px;letter-spacing:.07em;text-transform:uppercase;padding:2px 7px;border-radius:2px;vertical-align:middle;margin-left:5px;white-space:nowrap}
+.pill-vegan{background:rgba(50,180,80,.1);color:#6cd98a;border:1px solid rgba(50,180,80,.25)}
+.pill-local{background:rgba(201,168,76,.1);colorvar(--gold);border:1px solid rgba(201,168,76,.25)}
+.pill-speakeasy{background:rgba(120,60,200,.12);color:#c39ef5;border:1px solid rgba(120,60,200,.25)}
+.pill-halal{background:rgba(50,160,230,.1);color:#7ec8f0;border:1px solid rgba(50,160,230,.25)}
+.pill-smoke{background:rgba(255,255,255,.06);color:var(--gray-mid);border:1px solid rgba(255,255,255,.12)}
+.pill-wc{background:rgba(60,150,255,.08);color:#78b4f0;border:1px solid rgba(60,150,255,.18)}
+.pill-night{background:rgba(200,50,26,.1);color:#e87a65;border:1px solid rgba(200,50,26,.22)}
+.pill-sns{background:rgba(230,80,180,.1);color:#f0a0d8;border:1px solid rgba(230,80,180,.22)}
+.pill-diner{background:rgba(255,160,40,.1);color:#ffc070;border:1px solid rgba(255,160,40,.22)}
+.pill-sweet{background:rgba(240,100,140,.1);color:#f5a0bf;border:1px solid rgba(240,100,140,.22)}
+.pill-arch{background:rgba(60,200,200,.08);color:#80dede;border:1px solid rgba(60,200,200,.2)}
+
+header{min-height:100vh;display:flex;flex-direction:column;justify-content:center;border-bottom:1px solid rgba(255,255,255,.07);padding:6rem 0 4rem;overflow:hidden}
+.hero-bg-text{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-family:var(--display);font-size:clamp(80px,18vw,220px);color:rgba(255,255,255,.022);white-space:nowrap;pointer-events:none;user-select:none}
+.hero-eyebrow{display:flex;align-items:center;gap:12px;margin-bottom:2rem;animation:fadeUp .8s ease both}
+.hero-eyebrow span{font-family:var(--mono);font-size:11px;letter-spacing:.15em;color:var(--gray-mid);text-transform:uppercase}
+.hero-eyebrow::after{content:'';flex:1;max-width:80px;height:1px;background:rgba(255,255,255,.12)}
+h1.hero-title{font-family:var(--display);font-size:clamp(50px,10vw,100px);line-height:.92;color:var(--off-white);animation:fadeUp .8s .15s ease both}
+h1.hero-title em{font-family:var(--serif);font-style:italic;color:var(--gold-light);display:block;font-size:.72em;line-height:1.1}
+.hero-sub{margin-top:1.8rem;max-width:560px;font-size:15px;color:rgba(245,242,237,.6);line-height:1.8;animation:fadeUp .8s .3s ease both}
+.hero-meta{display:flex;align-items:center;gap:2rem;margin-top:2.5rem;flex-wrap:wrap;animation:fadeUp .8s .45s ease both}
+.price-block .price{font-family:var(--display);font-size:52px;color:var(--off-white);line-height:1}
+.price-block .price span{font-family:var(--mono);font-size:18px;color:var(--gold);margin-left:8px;vertical-align:bottom;letter-spacing:0.05em}
+.price-block .price-label{font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--gray-mid);text-transform:uppercase;margin-top:4px}
+.divider-v{width:1px;height:48px;background:rgba(255,255,255,.1)}
+.hero-stats{display:flex;gap:1.5rem}
+.stat-number{font-family:var(--display);font-size:28px;color:var(--gold-light);line-height:1}
+.stat-label{font-family:var(--mono);font-size:10px;color:var(--gray-mid);text-transform:uppercase;letter-spacing:.1em;margin-top:2px}
+.cta-primary{display:inline-block;margin-top:3rem;background:var(--red);color:#fff;font-family:var(--display);font-size:22px;letter-spacing:.06em;text-decoration:none;padding:16px 40px;transition:background .2s,transform .15s;animation:fadeUp .8s .6s ease both;cursor:pointer;border:none}
+.cta-primary:hover{background:var(--red-dark);transform:translateY(-2px)}
+.cta-note{display:block;margin-top:10px;font-family:var(--mono);font-size:10px;color:var(--gray-mid);letter-spacing:.08em;animation:fadeUp .8s .7s ease both}
+
+.ticker-wrap{overflow:hidden;border-top:1px solid rgba(255,255,255,.05);border-bottom:1px solid rgba(255,255,255,.05);background:rgba(255,255,255,.015);padding:11px 0}
+.ticker-track{display:flex;gap:3rem;animation:ticker 45s linear infinite;white-space:nowrap;width:max-content}
+.ticker-item{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--gray-mid);text-transform:uppercase}
+.ticker-item .dot{color:var(--red);margin-right:.4rem}
+@keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+.section{padding:5.5rem 0;border-bottom:1px solid rgba(255,255,255,.05)}
+
+.problem-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.05);margin-top:3rem}
+.problem-card{background:var(--black);padding:1.8rem 1.4rem;transition:background .2s}
+.problem-card:hover{background:rgba(255,255,255,.025)}
+.problem-number{font-family:var(--display);font-size:56px;color:rgba(200,50,26,.12);line-height:1;margin-bottom:.4rem}
+.problem-card h3{font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin-bottom:.5rem}
+.problem-card p{font-size:13px;color:rgba(245,242,237,.48);line-height:1.6}
+.highlight-box{border-left:3px solid var(--red);padding:1.4rem 1.8rem;background:rgba(200,50,26,.04);margin:2.5rem 0}
+.highlight-box p{font-family:var(--serif);font-style:italic;font-size:17px;color:var(--off-white);line-height:1.6}
+.highlight-box .note{font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin-top:.5rem;font-style:normal}
+
+.inside-intro{max-width:620px;color:rgba(245,242,237,.55);margin-top:1.4rem;font-size:15px;line-height:1.8}
+.chapters{margin-top:3rem;display:grid;gap:1px;background:rgba(255,255,255,.05)}
+.chapter{background:var(--black);display:grid;grid-template-columns:60px 1fr;gap:1.5rem;padding:1.8rem 2rem;align-items:start;transition:background .2s;border-left:2px solid transparent}
+.chapter:hover{background:rgba(255,255,255,.02);border-left-color:var(--red)}
+.chapter-icon{font-family:var(--display);font-size:38px;color:var(--gold);line-height:1;opacity:.65}
+.chapter-title{font-family:var(--display);font-size:22px;letter-spacing:.03em;color:var(--off-white);margin-bottom:3px}
+.chapter-sub{font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--gray-mid);margin-bottom:7px}
+.chapter-desc{font-size:13px;color:rgba(245,242,237,.48);line-height:1.65}
+.chapter-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
+.chapter-tag{font-family:var(--mono);font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(201,168,76,.28);padding:2px 7px;border-radius:2px}
+
+.db-section{padding:5.5rem 0;border-bottom:1px solid rgba(255,255,255,.05)}
+.db-intro{max-width:600px;font-size:14px;color:rgba(245,242,237,.5);line-height:1.8;margin-top:1rem;margin-bottom:2.5rem}
+.db-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(285px,1fr));gap:1px;background:rgba(255,255,255,.05)}
+.db-card{background:var(--black);padding:1.5rem 1.4rem;transition:background .18s;border-left:2px solid transparent}
+.db-card:hover{background:rgba(255,255,255,.025);border-left-color:var(--gold)}
+.db-card-name{font-family:var(--sans);font-size:13px;font-weight:600;color:var(--off-white);margin-bottom:4px;line-height:1.4}
+.db-card-addr{font-family:var(--mono);font-size:9px;letter-spacing:.04em;color:var(--gray-mid);margin-bottom:7px;line-height:1.6}
+.db-card-desc{font-size:12px;color:rgba(245,242,237,.44);line-height:1.65}
+.db-sub-heading{font-family:var(--display);font-size:20px;letter-spacing:.05em;color:rgba(245,242,237,.3);margin:2.5rem 0 1rem;padding-bottom:.5rem;border-bottom:1px solid rgba(255,255,255,.05)}
+
+.itinerary-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:1px;background:rgba(255,255,255,.05);margin-top:3rem}
+.day-card{background:var(--black);padding:2.5rem 2rem}
+.day-label{font-family:var(--display);font-size:72px;color:rgba(255,255,255,.03);line-height:1;margin-bottom:-.8rem}
+.day-title{font-family:var(--display);font-size:25px;color:var(--off-white);letter-spacing:.03em;margin-bottom:3px}
+.day-theme{font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-bottom:1.5rem}
+.stop{display:flex;gap:12px;margin-bottom:1.1rem;padding-bottom:1.1rem;border-bottom:1px solid rgba(255,255,255,.04)}
+.stop:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
+.stop-time{font-family:var(--mono);font-size:9px;color:var(--gray-mid);min-width:54px;padding-top:2px;letter-spacing:.05em}
+.stop-name{font-size:13px;font-weight:600;color:var(--off-white);margin-bottom:2px}
+.stop-note{font-size:11px;color:rgba(245,242,237,.4);line-height:1.5}
+
+.trouble-grid{display:grid;gap:1px;background:rgba(255,255,255,.05);margin-top:3rem}
+.trouble-card{background:var(--black);padding:2rem;border-left:2px solid transparent;transition:all .2s}
+.trouble-card:hover{background:rgba(255,255,255,.02);border-left-color:var(--gold)}
+.trouble-header{display:flex;align-items:baseline;gap:1rem;margin-bottom:.7rem}
+.trouble-area{font-family:var(--display);font-size:26px;color:var(--off-white);letter-spacing:.03em}
+.trouble-tag{font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--red);border:1px solid rgba(200,50,26,.28);padding:2px 7px;border-radius:2px}
+.trouble-problem{font-family:var(--mono);font-size:11px;color:rgba(245,242,237,.3);letter-spacing:.05em;margin-bottom:.7rem;line-height:1.5}
+.trouble-solution{font-size:13px;color:rgba(245,242,237,.55);line-height:1.7}
+.trouble-solution strong{color:var(--gold-light);font-weight:600}
+
+.emergency-section{padding:5rem 0;border-bottom:1px solid rgba(255,255,255,.05);background:rgba(200,50,26,.025)}
+.emergency-intro{max-width:580px;color:rgba(245,242,237,.5);font-size:14px;line-height:1.8;margin-top:1rem}
+.emergency-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1px;background:rgba(255,255,255,.05);margin-top:2.5rem;border:1px solid rgba(255,255,255,.05)}
+.em-card{background:var(--black);padding:1.8rem 1.5rem}
+.em-card-title{font-family:var(--display);font-size:19px;color:var(--off-white);letter-spacing:.04em;margin-bottom:1rem;display:flex;align-items:center;gap:8px}
+.em-card-title span{font-size:14px;color:var(--red)}
+.em-row{display:flex;justify-content:space-between;align-items:baseline;padding:5px 0;border-bottom:1px solid rgba(255,255,255,.04);gap:1rem}
+.em-row:last-child{border-bottom:none}
+.em-label{font-family:var(--mono);font-size:9px;letter-spacing:.06em;text-transform:uppercase;color:var(--gray-mid);flex-shrink:0}
+.em-value{font-family:var(--mono);font-size:10px;color:var(--off-white);text-align:right}
+.em-highlight{color:var(--gold-light)}
+.emergency-note{margin-top:1.8rem;padding:1.2rem 1.5rem;border:1px solid rgba(200,50,26,.18);background:rgba(200,50,26,.03)}
+.emergency-note p{font-family:var(--mono);font-size:10px;letter-spacing:.06em;color:rgba(245,242,237,.45);line-height:1.7}
+.emergency-note strong{color:var(--red)}
+
+.standouts{margin-top:3rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1px;background:rgba(255,255,255,.05)}
+.standout{background:var(--black);padding:2.2rem 1.8rem}
+.standout-number{font-family:var(--display);font-size:68px;color:var(--red);opacity:.1;line-height:1;margin-bottom:-.1rem}
+.standout h3{font-family:var(--display);font-size:21px;color:var(--off-white);margin-bottom:.5rem;letter-spacing:.03em}
+.standout p{font-size:13px;color:rgba(245,242,237,.48);line-height:1.65}
+
+.spot-bar{display:flex;justify-content:space-around;flex-wrap:wrap;gap:2rem;margin-top:3rem;padding:2.5rem 2rem;border:1px solid rgba(255,255,255,.05)}
+.big-num{font-family:var(--display);font-size:60px;color:var(--gold-light);line-height:1}
+.big-num span{font-family:var(--mono);font-size:20px;color:var(--gray-mid);margin-left:4px;vertical-align:bottom}
+.big-label{font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--gray-mid);margin-top:4px}
+
+.pull-quote-wrap{padding:5rem 0;border-bottom:1px solid rgba(255,255,255,.05);text-align:center}
+.pull-quote{font-family:var(--serif);font-style:italic;font-size:clamp(20px,3.5vw,32px);line-height:1.45;color:var(--off-white);max-width:660px;margin:0 auto}
+.pull-quote::before{content:'\201C';font-size:1.2em;color:var(--gold);font-style:normal}
+.pull-quote::after{content:'\201D';font-size:1.2em;color:var(--gold);font-style:normal}
+.pull-source{margin-top:1rem;font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--gray-mid)}
+
+.for-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:1px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.05);margin-top:3rem}
+.for-card{background:var(--black);padding:1.8rem 1rem;text-align:center}
+.for-emoji{font-size:24px;display:block;margin-bottom:.7rem}
+.for-label{font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:rgba(245,242,237,.4)}
+
+.final-cta{padding:8rem 0;text-align:center}
+.final-cta h2{font-family:var(--display);font-size:clamp(46px,9vw,94px);line-height:.92;color:var(--off-white);margin-bottom:1rem}
+.final-cta h2 em{font-family:var(--serif);font-style:italic;color:var(--gold-light)}
+.final-cta p{font-size:15px;color:rgba(245,242,237,.48);max-width:480px;margin:0 auto 2rem;line-height:1.7}
+.cta-group{display:flex;flex-direction:column;align-items:center;gap:1.2rem;justify-content:center}
+.cta-buttons{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;align-items:center}
+.trust-badge{font-family:var(--mono);font-size:10px;letter-spacing:0.08em;color:var(--gold);text-transform:uppercase;opacity:0.85;display:flex;align-items:center;gap:6px}
+
+.cta-secondary{display:inline-block;font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--gray-mid);border:1px solid rgba(255,255,255,.1);padding:14px 28px;text-decoration:none;transition:color .2s,border-color .2s}
+.cta-secondary:hover{color:var(--off-white);border-color:rgba(255,255,255,.28)}
+
+footer{padding:2.5rem 0;border-top:1px solid rgba(255,255,255,.05)}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
+.footer-logo{font-family:var(--display);font-size:17px;letter-spacing:.05em;color:rgba(245,242,237,.22)}
+.footer-note{font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:rgba(245,242,237,.16)}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+</style>
+</head>
+<body>
+
+<!-- ═══ HERO ═══ -->
+<header>
+  <div class="hero-bg-text">TOKYO</div>
+  <div class="container">
+    <div class="hero-eyebrow"><span>Digital Guide · 2026 Edition · 11 Chapters · 140+ Spots</span></div>
+    <h1 class="hero-title">The Ultimate<br>2-Day Tokyo<br><em>Culture & Survival Bible</em></h1>
+    <p class="hero-sub">Harajuku · Shibuya · Daikanyama · Ebisu — a field manual built for sneaker heads, vinyl hunters, streetwear obsessives, music producers, and cultural explorers who demand more than a tourist map.</p>
+    <div class="hero-meta">
+      <div class="price-block">
+        <div class="price">$20 <span>(Approx. ¥3,100)</span></div>
+        <div class="price-label">One-time · Instant PDF download</div>
+      </div>
+      <div class="divider-v"></div>
+      <div class="hero-stats">
+        <div class="stat"><div class="stat-number">140+</div><div class="stat-label">Curated Spots</div></div>
+        <div class="stat"><div class="stat-number">11</div><div class="stat-label">Chapters</div></div>
+        <div class="stat"><div class="stat-number">2</div><div class="stat-label">Perfect Days</div></div>
+      </div>
+    </div>
+    <a href="#buy" class="cta-primary">GET THE BIBLE — $20 (¥3,100) →</a>
+    <span class="cta-note">✦ Instant download · Works offline · Screenshot-ready Emergency Quick Card included</span>
+  </div>
+</header>
+
+<!-- ═══ TICKER ═══ -->
+<div class="ticker-wrap">
+  <div class="ticker-track">
+    <span class="ticker-item"><span class="dot">✦</span>Supreme · Neighborhood · BAPE · KITH · NOAH · Human Made · Stussy · UNDEFEATED · MORTAR</span>
+    <span class="ticker-item"><span class="dot">✦</span>WORM TOKYO · KICKS LAB · atmos · A+S · Goro's · Warehouse Denim</span>
+    <span class="ticker-item"><span class="dot">✦</span>Disk Union · Big Love Records · Manhattan Records · Discland JARO 1973</span>
+    <span class="ticker-item"><span class="dot">✦</span>WOMB · Liquidroom · Bar Trench · Nonbei Yokocho · Shibuya OIRAN · TRUNK Hotel</span>
+    <span class="ticker-item"><span class="dot">✦</span>Fuglen · Blue Bottle · ONIBUS · Streamer · The Roastery by NOZY · Janai Speakeasy</span>
+    <span class="ticker-item"><span class="dot">✦</span>Flipper's Pancakes · MICASADECO · Harajuku Crepe Culture · BELTZ Basque Cake</span>
+    <span class="ticker-item"><span class="dot">✦</span>The Tokyo Toilet · Perfect Days Trail · Emergency Quick Card · Vegan Survival Map</span>
+  </div>
+</div>
+
+<!-- ═══ PROBLEM ═══ -->
+<section class="section">
+  <div class="container">
+    <span class="section-label">§ 01 — The Problem</span>
+    <h2 class="section-title">Most Guidebooks<br><em>Waste Your Time</em></h2>
+    <span class="red-line"></span>
+    <p style="max-width:580px;color:rgba(245,242,237,.52);font-size:15px;line-height:1.8">You didn't fly to Tokyo to queue at a chain ramen shop from a 2019 listicle. Standard travel guides don't speak your language — they don't know Goro's from Gucci, WORM from Walmart, or a Disk Union jazz floor from a Spotify playlist.</p>
+    <div class="problem-grid">
+      <div class="problem-card"><div class="problem-number">01</div><h3>The Shibuya Maze</h3><p>Japan's most complex station swallows tourists whole. Locals surface-walk with Google Maps. This guide tells you exactly which exits matter — and which backstreets are faster than any subway.</p></div>
+      <div class="problem-card"><div class="problem-number">02</div><h3>The Cash Wall</h3><p>Harajuku's best shops — the ones that actually matter — are still cash-only. No warning. No ATM in sight. We tell you where to pull cash before you hit the wall.</p></div>
+      <div class="problem-card"><div class="problem-number">03</div><h3>The Survival Crisis</h3><p>No restroom when you need one. Nowhere to smoke legally. Tokyo's rules are strict — but totally manageable once you know them. This Bible solves all four common crises before they happen.</p></div>
+      <div class="problem-card"><div class="problem-number">04</div><h3>The Language Wall</h3><p>Ebisu's best restaurants have no English menus and no walk-in seats. One phrase and one routing trick fixes everything — and it's on page one.</p></div>
+    </div>
+    <div class="highlight-box">
+      <p>Tokyo is the most culturally dense city on earth — but only if you know where to look. This Bible is the shortcut that takes locals years to build.</p>
+      <span class="note">↳ Curated by a true Tokyo insider, verified on the ground in 2026</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CHAPTER OVERVIEW ═══ -->
+<section class="section">
+  <div class="container">
+    <span class="section-label">§ 02 — What's Inside</span>
+    <h2 class="section-title">11 Chapters.<br><em>Zero Filler.</em></h2>
+    <span class="red-line"></span>
+    <p class="inside-intro">140+ spots across 11 chapters — every entry with precise address, local character, and the insider intelligence that changes how you move through the city.</p>
+    <div class="chapters">
+      <div class="chapter">
+        <div class="chapter-icon">衣</div>
+        <div>
+          <div class="chapter-sub">Chapter 01 · Streetwear & Sneakers</div>
+          <div class="chapter-title">The Grail Tier</div>
+          <div class="chapter-desc">Supreme's three Tokyo outposts. WORM TOKYO — the ultra-rare resell sanctuary NBA players shop off the books. KICKS LAB, atmos, A+S, NEIGHBORHOOD, NOAH, Palace, KITH, Human Made, Stussy, BEAMS and more — each with precise address, best-visit timing, and rarity score.</div>
+          <div class="chapter-tags"><span class="chapter-tag">Supreme × 3 locations</span><span class="chapter-tag">WORM insider intel</span><span class="chapter-tag">25+ stores mapped</span></div>
+        </div>
+      </div>
+      <div class="chapter">
+        <div class="chapter-icon">古</div>
+        <div>
+          <div class="chapter-sub">Chapter 02 · Vintage & Archive</div>
+          <div class="chapter-title">The Archive Hunt</div>
+          <div class="chapter-desc">Tokyo's vintage circuit is the finest in the world. WAREHOUSE's obsessively faithful denim reproductions. Goro's mythology — the feather pendant queue wraps the block for a reason. Hollywood Ranch Market, a Daikanyama institution since 1975. RAGTAG, RINKAN, and the second-hand circuit ranked by price-to-fire ratio.</div>
+          <div class="chapter-tags"><span class="chapter-tag">Warehouse denim</span><span class="chapter-tag">Goro's lore</span><span class="chapter-tag">HRM since 1975</span></div>
+        </div>
+      </div>
+      <div class="chapter">
+        <div class="chapter-icon">食</div>
+        <div>
+          <div class="chapter-sub">Chapter 03 · Food & Drink</div>
+          <div class="chapter-title">Eat Like a Local</div>
+          <div class="chapter-desc">The no-wait tonkotsu secret. Hidden burger alleys. Eric South's legendary South Indian curry. Vegan-friendly spots baked into mixed-group routing. Shibuya Nonbei Yokocho alley. 30+ restaurants mapped across all four neighborhoods with full dietary flags.</div>
+          <div class="chapter-tags"><span class="chapter-tag">Vegan map included</span><span class="chapter-tag">Halal options</span><span class="chapter-tag">Late-night routing</span></div>
+        </div>
+      </div>
+      <div class="chapter">
+        <div class="chapter-icon">音</div>
+        <div>
+          <div class="chapter-sub">Chapter 04 · Records & Music</div>
+          <div class="chapter-title">The Vinyl Circuit</div>
+          <div class="chapter-desc">15 stores mapped. Disk Union's genre floors. Big Love (craft beer + rare indie = paradise). Manhattan Records for hip-hop. The 1973-founded Discland JARO jazz bunker. COCO ISLE reggae den. Full Tower Records 8-floor navigation guide.</div>
+          <div class="chapter-tags"><span class="chapter-tag">15 stores mapped</span><span class="chapter-tag">Genre routing</span><span class="chapter-tag">Listening bar intel</span></div>
+        </div>
+      </div>
+      <div class="chapter">
+        <div class="chapter-icon">夜</div>
+        <div>
+          <div class="chapter-sub">Chapter 05 · Clubs & Bars</div>
+          <div class="chapter-title">Tokyo After Dark</div>
+          <div class="chapter-desc">TRUNK Hotel Cat Street as the city's premier warm-up lounge. WOMB — world-ranked, chest-shaking sound system. HARLEM for hip-hop. Bar Trench (world's best bar lists) hidden behind a bookshelf door. Shibuya OIRAN. DJ Bar Bridge sky-deck. LIQUIDROOM for live legends. Full night sequencing guide + address database included.</div>
+          <div class="chapter-tags"><span class="chapter-tag">Warm-up sequence</span><span class="chapter-tag">Venue genre map</span><span class="chapter-tag">Entry tips</span></div>
+        </div>
+      </div>
+      <div class="chapter">
+        <div class="chapter-icon">珈</div>
+        <div>
+          <div class="chapter-sub">Chapter 06 · Coffee Culture</div>
+          <div class="chapter-title">Third Wave & Beyond</div>
+          <div class="chapter-desc">20+ cafés mapped. Fuglen's Norwegian minimalism. Blue Bottle in a park pavilion. The Roastery by NOZY on Cat Street. JANAI Coffee — solve a riddle on their website and unlock a speakeasy bar hidden behind the counter. Saruta-hiko Ebisu flagship origin story.</div>
+          <div class="chapter-tags"><span class="chapter-tag">20+ cafés mapped</span><span class="chapter-tag">Janai speakeasy</span><span class="chapter-tag">Roastery circuit</span></div>
+        </div>
+      </div>
+      <div class="chapter">
+        <div class="chapter-icon">甘</div>
+        <div>
+          <div class="chapter-sub">Chapter 07 · Sweet Pilgrimage</div>
+          <div class="chapter-title">Fluffy, Creamy & Legendary</div>
+          <div class="chapter-desc">Tokyo's world-famous soufflé pancake scene. Harajuku crepe culture — the original 200+ combination stalls that inspired global street food. BELTZ's lava Basque cheesecake. JAPANESE ICE OUCA's seasonal matcha creations. French patisseries and malasada doughnut specialists, all mapped.</div>
+          <div class="chapter-tags"><span class="chapter-tag">Flipper's · MICASADECO</span><span class="chapter-tag">Crepe circuit</span><span class="chapter-tag">Beltz basque cake</span></div>
+        </div>
+      </div>
+      <div class="chapter">
+        <div class="chapter-icon">煙</div>
+        <div>
+          <div class="chapter-sub">Chapter 08 · Smoking Survival</div>
+          <div class="chapter-title">The Smoke Map</div>
+          <div class="chapter-desc">Ten legal zones mapped across all four neighborhoods. Hidden indoor lounges, rainy-day shelters, and the free lounge inside Shibuya Fukuras that most tourists never find. Every spot comes with a rain contingency and nearest landmark.</div>
+          <div class="chapter-tags"><span class="chapter-tag">10+ legal zones</span><span class="chapter-tag">Indoor &amp; outdoor</span><span class="chapter-tag">Rain plan included</span></div>
+        </div>
+      </div>
+      <div class="chapter">
+        <div class="chapter-icon">洗</div>
+        <div>
+          <div class="chapter-sub">Chapter 09 · The Tokyo Toilet Trail</div>
+          <div class="chapter-title">The Perfect Days Tour</div>
+          <div class="chapter-desc">Wim Wenders made an award-winning film about them. Pritzker laureates designed them. This chapter maps the cleanest, most architecturally extraordinary public facilities in the district — including the Kashiwa Sato touchless white cube in Ebisu and the Fumihiko Maki pavilion in Ebisu East Park.</div>
+          <div class="chapter-tags"><span class="chapter-tag">Tokyo Toilet project</span><span class="chapter-tag">Perfect Days sites</span><span class="chapter-tag">Suitcase-friendly</span></div>
+        </div>
+      </div>
+      <div class="chapter">
+        <div class="chapter-icon">🚨</div>
+        <div>
+          <div class="chapter-sub">Chapter 10 · Emergency Quick Card</div>
+          <div class="chapter-title">When Things Go Wrong</div>
+          <div class="chapter-desc">Screenshot-formatted card for your phone lock screen. Emergency numbers, multilingual hospitals, credit card freeze hotlines, KOBAN police box locations, train lost-property contacts, and five survival Japanese phrases — everything you need when signal is zero and panic is high.</div>
+          <div class="chapter-tags"><span class="chapter-tag">Emergency numbers</span><span class="chapter-tag">Hospital addresses</span><span class="chapter-tag">Survival phrases</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ STATS ═══ -->
+<div class="container">
+  <div class="spot-bar">
+    <div class="spot-stat"><div class="big-num">140+</div><div class="big-label">Curated locations</div></div>
+    <div class="spot-stat"><div class="big-num">30+</div><div class="big-label">Streetwear &amp; sneaker stores</div></div>
+    <div class="spot-stat"><div class="big-num">15</div><div class="big-label">Record shops</div></div>
+    <div class="spot-stat"><div class="big-num">20+</div><div class="big-label">Cafés mapped</div></div>
+    <div class="spot-stat"><div class="big-num">11</div><div class="big-label">Chapters</div></div>
+  </div>
+</div>
+
+<!-- ═══ DATABASE: STREETWEAR ═══ -->
+<section class="db-section">
+  <div class="container">
+    <span class="section-label">§ 03 — Full Spot Database</span>
+    <h2 class="section-title">衣 · Streetwear<br><em>&amp; Archive</em></h2>
+    <span class="red-line"></span>
+    <p class="db-intro">Every shop with its exact address in English and Japanese (copy-paste for Google Maps or show your taxi driver) — plus the local character that tells you whether it's worth your time and what to do once you're inside.</p>
+
+    <div class="db-sub-heading">SNEAKERS &amp; STREETWEAR</div>
+    <div class="db-grid">
+      <div class="db-card">
+        <div class="db-card-name">Supreme Harajuku <span class="pill pill-local">Flagship</span></div>
+        <div class="db-card-addr">4-32-7 Jingumae, Shibuya (東京都渋谷区神宮前4-32-7)</div>
+        <div class="db-card-desc">The Cat Street flagship. Always packed, always worth it. If you're hunting a limited drop, mornings are your only move — the queues build fast and the doors close faster.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Supreme Shibuya</div>
+        <div class="db-card-addr">1-18-2 Jinnan, Shibuya (東京都渋谷区神南1-18-2)</div>
+        <div class="db-card-desc">The original NYC streetwear empire, Tokyo chapter. Entry restrictions apply on drop days. One of the genuine cultural landmarks on this entire list.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Supreme Daikanyama <span class="pill pill-local">★ Local Insider Pick</span></div>
+        <div class="db-card-addr">1-6 Hachiyamacho, Shibuya (東京都渋谷区鉢山町1-6)</div>
+        <div class="db-card-desc">The quietest of the three Tokyo Supremes. If Harajuku is a circus, this is the members-only back room. Same product, a fraction of the chaos.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">WORM TOKYO <span class="pill pill-local">★ NBA Players Shop Here</span></div>
+        <div class="db-card-addr">Jingumae, Shibuya — back-alley location (東京都渋谷区神宮前エリア)</div>
+        <div class="db-card-desc">This is the one. A premium resale sanctuary so loaded with ultra-rare grails that overseas rappers and NBA players visit on the down-low. The most intense sneaker room in Tokyo — possibly on earth.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">KICKS LAB. Harajuku</div>
+        <div class="db-card-addr">4-32-5 Jingumae, Shibuya (東京都渋谷区神宮前4-32-5)</div>
+        <div class="db-card-desc">Walls lined floor-to-ceiling with heat — from core classics to Japan-exclusive colourways and insane collabs that never made it overseas. Budget serious time here.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">atmos Shibuya / Harajuku</div>
+        <div class="db-card-addr">31-8 Udagawacho, Shibuya (東京都渋谷区宇田川町31-8)</div>
+        <div class="db-card-desc">The brand that helped put Tokyo sneaker culture on the global map. Their exclusive colourways and Japan-only drops are consistently targeted by international heads.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">A+S (Architecture and Sneakers)</div>
+        <div class="db-card-addr">3-34-10 Jingumae, Shibuya — 2F (東京都渋谷区神宮前3-34-10 2F)</div>
+        <div class="db-card-desc">Where architecture meets footwear. A tightly curated selection of premium sneakers for the grown collector — no hype noise, just beautifully considered product in a beautifully considered space.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Human Made Shibuya <span class="pill pill-local">NIGO</span></div>
+        <div class="db-card-addr">15-1 Udagawacho, Shibuya PARCO 1F (東京都渋谷区宇田川町15-1 渋谷PARCO 1F)</div>
+        <div class="db-card-desc">NIGO's love letter to vintage Americana, rebuilt for the 21st century. The futuristic interior is worth seeing even without spending — then you see the limited accessories and you spend.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">NEIGHBORHOOD Harajuku</div>
+        <div class="db-card-addr">4-32-7 Jingumae, Shibuya (東京都渋谷区神宮前4-32-7)</div>
+        <div class="db-card-desc">One of the original Ura-Harajuku brands and still one of the most respected. Military meets biker culture, crafted in Japan, worn by people who actually know. No hype tax — just conviction.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">NOAH TOKYO</div>
+        <div class="db-card-addr">4-26-29 Jingumae, Shibuya (東京都渋谷区神宮前4-26-29)</div>
+        <div class="db-card-desc">Built by Supreme's former design director. Thoughtful, principled streetwear with a social conscience that never feels preachy. The anti-hype hype brand — and that's exactly why people love it.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Stussy Harajuku</div>
+        <div class="db-card-addr">4-31-16 Jingumae, Shibuya (東京都渋谷区神宮前4-31-16)</div>
+        <div class="db-card-desc">The original streetwear institution, still thriving. Japan-exclusive drops and collabs make this a mandatory stop. Morning visits are key — the good stuff walks before noon.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Palace Skateboards Tokyo</div>
+        <div class="db-card-addr">5-9-20 Jingumae, Shibuya (東京都渋谷区神宮前5-9-20)</div>
+        <div class="db-card-desc">London's finest export to Tokyo. The irreverent graphics, the skate DNA, the anti-luxury luxury — Palace has a global cult following, and the Tokyo location draws serious collectors from across Asia.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">KITH TOKYO <span class="pill pill-local">★ Local Insider Pick</span></div>
+        <div class="db-card-addr">6-20-10 Jingumae, MIYASHITA PARK North 1F (東京都渋谷区神宮前6-20-10 MIYASHITA PARK North 1F)</div>
+        <div class="db-card-desc">NY's premier sneaker and lifestyle store landed inside Miyashita Park and immediately had a permanent queue. The Tokyo-exclusive products alone justify the trip.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">A BATHING APE (BAPE) Harajuku</div>
+        <div class="db-card-addr">4-21-5 Jingumae, Shibuya (東京都渋谷区神宮前4-21-5)</div>
+        <div class="db-card-desc">The camo that went global. Pharrell wore it. Kanye wore it. Half the world wants it. Buying BAPE at the Harajuku flagship is the source — everything else is downstream.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">BEAMS Harajuku</div>
+        <div class="db-card-addr">3-24-7 Jingumae, Shibuya (東京都渋谷区神宮前3-24-7)</div>
+        <div class="db-card-desc">The grandfather of Japanese select shops. BEAMS invented the template that half the boutiques on this list follow. Still setting trends, still finding the next thing before anyone else does.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">NUBIAN Shibuya <span class="pill pill-local">★ Local Insider Pick</span></div>
+        <div class="db-card-addr">15-1 Udagawacho, Shibuya PARCO 3F (東京都渋谷区宇田川町15-1 渋谷PARCO 3F)</div>
+        <div class="db-card-desc">The high-end edit inside PARCO. International designer brands alongside Japanese labels that don't get Western distribution. If it's in NUBIAN, someone with taste decided it belongs there.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">FREAK'S STORE Shibuya</div>
+        <div class="db-card-addr">1-13-1 Jinnan, Shibuya (東京都渋谷区神南1-13-1)</div>
+        <div class="db-card-desc">American casual filtered through a Tokyo lens. Unpretentious, wearable, genuinely cool. The kind of shop where you go in for one thing and leave with a full fit.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Hide and Seek Shibuya</div>
+        <div class="db-card-addr">6-11-1 Jingumae, Shibuya (東京都渋谷区神宮前6-11-1)</div>
+        <div class="db-card-desc">A genuine Ura-Harajuku survivor from the '90s. No Instagram aesthetic, no tourist trail. This is for the heads who already know — and for everyone else who wants to understand where Tokyo street culture actually came from.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">UNDEFEATED Shibuya</div>
+        <div class="db-card-addr">1-19-13 Jinnan, Shibuya (東京都渋谷区神南1-19-13)</div>
+        <div class="db-card-desc">LA's premium sneaker powerhouse. The ultimate pilgrimage site for Tokyo sneakerheads, renowned for camp-outs and high-heat sneaker drops in the Jinnan/Harajuku grid. If there's a queue outside, you already know.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Arktz Shibuya</div>
+        <div class="db-card-addr">1-11-5 Jinnan, Shibuya — Daikan Plaza 2F (東京都渋谷区神南1-11-5 ダイカンプラザ 2F)</div>
+        <div class="db-card-desc">A legendary, hardcore skate shop supporting Udagawacho's skate scene since its very beginning. This is where real Tokyo skaters lock in their hardware — not a boutique, not a concept store. The genuine article.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">MORTAR TOKYO</div>
+        <div class="db-card-addr">1-3-4 Jinnan, Shibuya (東京都渋谷区神南1-3-4)</div>
+        <div class="db-card-desc">A high-end skate boutique boasting stunning raw concrete architecture. A masterful cultural crossover of raw street skating and high-fashion aesthetics in Jinnan — the kind of space that makes you stop walking and just stare.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">NEIGHBORHOOD Shibuya</div>
+        <div class="db-card-addr">1-8-13 Jinnan, Shibuya (東京都渋谷区神南1-8-13)</div>
+        <div class="db-card-desc">A titan of the 90s Ura-Harajuku movement, now anchored in Jinnan. Its rugged yet sophisticated military, motorcycle, and outdoor-inspired garments command a cult global following. The Shibuya outpost carries the full weight of the brand's legacy.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">BAPE STORE Shibuya</div>
+        <div class="db-card-addr">13-17 Udagawacho, Shibuya (東京都渋谷区宇田川町13-17)</div>
+        <div class="db-card-desc">The epicenter of global street culture defined by the iconic "BAPE Camo." The Shibuya flagship's neon-lit, futuristic interior is a visual attraction in its own right — global hypebeasts treat this as mandatory. The Harajuku store is the origin; this one is the statement.</div>
+      </div>
+    </div>
+
+    <div class="db-sub-heading">VINTAGE &amp; ARCHIVE · 古着</div>
+    <div class="db-grid">
+      <div class="db-card">
+        <div class="db-card-name">WAREHOUSE Tokyo <span class="pill pill-local">Denim Legend</span></div>
+        <div class="db-card-addr">1-29-8 Ebisunishi, Shibuya (東京都渋谷区恵比寿西1-29-8)</div>
+        <div class="db-card-desc">The brand that denim obsessives travel to Japan specifically to visit. Every stitch, every fade, every seam irregularity of vintage Levi's — reproduced with frightening accuracy. A pilgrimage, not just a shop.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">HOLLYWOOD RANCH MARKET</div>
+        <div class="db-card-addr">28-17 Sarugakucho, Shibuya (東京都渋谷区猿楽町28-17)</div>
+        <div class="db-card-desc">Standing in Daikanyama since 1975. American workwear and vintage Americana, filtered through decades of Japanese tastemaking. A living institution — the kind of place that shapes how a neighborhood feels.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Goro's <span class="pill pill-local">Living Myth</span></div>
+        <div class="db-card-addr">4-29-4 Jingumae, Shibuya (東京都渋谷区神宮前4-29-4)</div>
+        <div class="db-card-desc">The legendary Harajuku Indian jewelry brand. The daily queue wraps the block for a reason — a single feather pendant from here carries more cultural weight than most designer pieces. Understanding Goro's means understanding Harajuku.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">RAGTAG Harajuku</div>
+        <div class="db-card-addr">6-14-2 Jingumae, Shibuya (東京都渋谷区神宮前6-14-2)</div>
+        <div class="db-card-desc">Three floors of exceptional second-hand — from archive designer pieces in pristine condition to rare Japanese streetwear you won't find anywhere else. The grading here is serious; everything is the real thing.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">RINKAN Shibuya</div>
+        <div class="db-card-addr">1-12-16 Jinnan, Shibuya (東京都渋谷区神南1-12-16)</div>
+        <div class="db-card-desc">For buyers with a sharp eye and a high budget. Supreme archives, Chrome Hearts, rare designer pieces — the kind of shop where every item has been vetted twice before it hits the floor.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">KINJI Harajuku</div>
+        <div class="db-card-addr">4-31-10 Jingumae, YM Square Harajuku B1F (東京都渋谷区神宮前4-31-10 YMスクウェア原宿 B1F)</div>
+        <div class="db-card-desc">Volume vintage. The inventory is enormous and the prices are genuinely fair — American casual, workwear, and sportswear from every era. Come with time and no agenda; the best finds here are always unexpected.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">A.P.C. Daikanyama</div>
+        <div class="db-card-addr">11-9 Sarugakucho, Shibuya (東京都渋谷区猿楽町11-9)</div>
+        <div class="db-card-desc">French minimalism at its sharpest, housed in a space that feels like Daikanyama was built around it. The denim here is some of the best you can buy new — clean lines, premium fabric, no noise.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Maison Kitsuné Daikanyama</div>
+        <div class="db-card-addr">20-14 Sarugakucho, Shibuya (東京都渋谷区猿楽町20-14)</div>
+        <div class="db-card-desc">Paris meets Tokyo inside a space that incorporates traditional Japanese architectural details with bold confidence. The apparel is as good as the building — relaxed, smart, and completely without effort.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Gullam Daikanyama <span class="pill pill-local">Artisan</span></div>
+        <div class="db-card-addr">16-19 Uguisudanicho, Shibuya (東京都渋谷区鶯谷町16-19)</div>
+        <div class="db-card-desc">The artisan mode extreme. One of the quietest and most singular stores on this entire list — handmade pieces from global makers who care more about the craft than the hype. Discovered only by those who deserve it.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Styles Daikanyama <span class="pill pill-local">★ Local Insider Pick</span></div>
+        <div class="db-card-addr">11-1 Sarugakucho, Shibuya (東京都渋谷区猿楽町11-1)</div>
+        <div class="db-card-desc">A premium sneaker select that treats footwear as fashion — not hype. Limited edition models are consistently stocked. The curation says more about the owner's taste than any algorithm ever could.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Ameri Vintage Daikanyama</div>
+        <div class="db-card-addr">30-8 Sarugakucho, Shibuya (東京都渋谷区猿楽町30-8)</div>
+        <div class="db-card-desc">Vintage and contemporary in aggressive collision. The women's archive here is genuinely edgy — not fashion-week theatrical, but real street-level cool with a sharp aesthetic point of view.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Rats Jolly Roger Ebisu</div>
+        <div class="db-card-addr">2-12-1 Ebisunishi, Shibuya (東京都渋谷区恵比寿西2-12-1)</div>
+        <div class="db-card-desc">Adult biker culture at its most stripped back. Rugged, handcrafted, completely uninterested in trends. A hideout for locals who are done trying to keep up with the hype cycle and just want things built to last.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ DATABASE: FOOD ═══ -->
+<section class="db-section">
+  <div class="container">
+    <h2 class="section-title">食 · Food<br><em>&amp; Drink</em></h2>
+    <span class="red-line"></span>
+    <p class="db-intro">Every restaurant mapped with dietary flags baked in. Vegan-friendly spots are fully signposted for mixed groups — no one at the table compromises.</p>
+
+    <div class="db-sub-heading">EBISU AREA</div>
+    <div class="db-grid">
+      <div class="db-card">
+        <div class="db-card-name">WE ARE THE FARM Ebisu <span class="pill pill-vegan">Vegan Friendly</span></div>
+        <div class="db-card-addr">2-8-10 Ebisunishi, Shibuya (東京都渋谷区恵比寿西2-8-10)</div>
+        <div class="db-card-desc">Farm-to-table taken literally — the vegetables here come from the restaurant's own fields. Fully vegetarian and vegan-friendly, it's the best argument against anyone who still thinks plant-based means boring.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Hemp Cafe Tokyo <span class="pill pill-vegan">Vegan Friendly</span></div>
+        <div class="db-card-addr">1-17-1 Ebisunishi, Shibuya — 8F (東京都渋谷区恵比寿西1-17-1 8F)</div>
+        <div class="db-card-desc">100% plant-based, hemp-ingredient-forward bar and kitchen eight floors up. Vegan tacos, vegan junk food, organic wine. Tokyo's most unexpected wellness flex — with a serious view.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">GREEN BROTHERS Ebisu <span class="pill pill-vegan">Vegan Friendly</span></div>
+        <div class="db-card-addr">1-9-7 Ebisunishi, Shibuya (東京都渋谷区恵比寿西1-9-7)</div>
+        <div class="db-card-desc">New York-style custom salad bowls — enormous, fully customisable, and vegan-protein-friendly. The only salad that actually satisfies a skater. Bring the whole group; there's something here for everyone.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">SUMI-BIO <span class="pill pill-vegan">Vegan Friendly</span></div>
+        <div class="db-card-addr">1-22-10 Ebisu, Shibuya (東京都渋谷区恵比寿1-22-10)</div>
+        <div class="db-card-desc">Organic vegetables, brown rice, and charcoal-grill technique. Multiple fully vegan options on every menu — clean food that doesn't feel like it's punishing you for enjoying life.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Surakkan Ebisu</div>
+        <div class="db-card-addr">4-3-1 Ebisu, Shibuya (東京都渋谷区恵比寿4-3-1)</div>
+        <div class="db-card-desc">Sophisticated Korean dining in one of Ebisu's most refined spaces. The dak-hanmari whole chicken soup is exceptional; the high-grade grilled meats are worth the splurge. For the night you want to eat well.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">AFURI Ebisu</div>
+        <div class="db-card-addr">1-1-7 Ebisu, Shibuya (東京都渋谷区恵比寿1-1-7)</div>
+        <div class="db-card-desc">The ramen that converted people who claimed they didn't like ramen. Clean, citrus-forward yuzu-shio broth. QR code ordering in full English. Zero Japanese required, zero reservation needed. A flawless entry point.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Kagawa Ippuku Ebisu <span class="pill pill-local">Michelin Bib</span></div>
+        <div class="db-card-addr">1-2-7 Ebisunishi, Shibuya (東京都渋谷区恵比寿西1-2-7)</div>
+        <div class="db-card-desc">Michelin Bib Gourmand-awarded Sanuki udon from Kagawa — the udon capital of Japan. Crystal-clear dashi broth and QQ-textured noodles. The curry udon is a spiritual experience. Budget lunch, world-class execution.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Meshidokoro Kozuchi <span class="pill pill-diner">Local Diner</span></div>
+        <div class="db-card-addr">1-7-6 Ebisu, Shibuya (東京都渋谷区恵比寿1-7-6)</div>
+        <div class="db-card-desc">A miracle of Showa-era Tokyo surviving in the middle of one of its most expensive neighbourhoods. Cheap, fast, enormous portions — the kind of canteen that locals have eaten at since before most tourists were born.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Ebisu Stand Fuji <span class="pill pill-diner">Neo Retro</span></div>
+        <div class="db-card-addr">1-7-2 Ebisunishi, Shibuya (東京都渋谷区恵比寿西1-7-2)</div>
+        <div class="db-card-desc">Deliberately neo-retro izakaya — the kind of place that nails every detail of a classic Japanese standing bar while feeling completely of the moment. Cheap beer, good food, genuine atmosphere.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Kamamoto Tanbeie Ebisu</div>
+        <div class="db-card-addr">1-3-8 Ebisuminami, Shibuya (東京都渋谷区恵比寿南1-3-8)</div>
+        <div class="db-card-desc">Charcoal-grilled wagyu tongue and freshly cooked premium white rice served counter-side. The combination sounds simple until you taste it — then you understand why the counter is always full.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Ura-Ebisu Jinenjo Mura</div>
+        <div class="db-card-addr">4-22-10 Ebisu, Shibuya (東京都渋谷区恵比寿4-22-10)</div>
+        <div class="db-card-desc">A specialist in jinenjo — Japan's premium wild mountain yam, ground into a viscous, intensely flavourful tororo paste. Served over rice or in nabe hot pot. Deeply healthy, deeply Japanese, deeply good.</div>
+      </div>
+    </div>
+
+    <div class="db-sub-heading">SHIBUYA &amp; HARAJUKU AREA</div>
+    <div class="db-grid">
+      <div class="db-card">
+        <div class="db-card-name">Kyushu Jangara Harajuku <span class="pill pill-vegan">Vegan Ramen</span></div>
+        <div class="db-card-addr">1-15-1 Jingumae, Shibuya (東京都渋谷区神宮前1-15-1)</div>
+        <div class="db-card-desc">A legacy tonkotsu institution that quietly developed a fully vegan version of their rich pork-bone broth. The result is genuinely extraordinary. The ultimate answer for mixed groups where some eat meat and some don't.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">WE ARE THE FARM Shibuya <span class="pill pill-vegan">Vegan Friendly</span></div>
+        <div class="db-card-addr">1-5-4 Jinnan, Shibuya (東京都渋谷区神南1-5-4)</div>
+        <div class="db-card-desc">Away from the Shibuya chaos, in the quieter Jinnan neighbourhood. All-you-can-eat kale and a staggering range of straight-from-the-farm fresh vegetables. A full reset after a day in the concrete.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">BiOcafe <span class="pill pill-vegan">Vegan Friendly</span></div>
+        <div class="db-card-addr">16-14 Udagawacho, Shibuya (東京都渋谷区宇田川町16-14)</div>
+        <div class="db-card-desc">Japan's first organic café, tucked into the back of Shibuya's Center-gai. Pesticide-free vegetables, vegan burgers, macrobiotic sweets. The original — and still one of the best.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Brown Rice Tokyo Omotesando <span class="pill pill-vegan">Vegan Friendly</span></div>
+        <div class="db-card-addr">5-1-8 Jingumae, Shibuya (東京都渋谷区神宮前5-1-8)</div>
+        <div class="db-card-desc">Neal's Yard Remedies runs a Japanese vegan kitchen, and the result is beautiful. Traditional ichiju-sansai set meals — one soup, three dishes, brown rice — presented with extraordinary care. The rare vegan meal that feels like fine dining.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">HIDE OUT Shibuya <span class="pill pill-vegan">Vegan Friendly</span></div>
+        <div class="db-card-addr">35-4 Udagawacho, Shibuya (東京都渋谷区宇田川町35-4)</div>
+        <div class="db-card-desc">Attic bar with street-culture energy and an actually serious vegan menu. Vegan pizza, organic wine, the whole thing. The kind of place you find by accident and then bring everyone back to.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Menya GAGA Omotesando <span class="pill pill-local">★ No-Queue Secret</span></div>
+        <div class="db-card-addr">5-11-2 Jingumae, Shibuya (東京都渋谷区神宮前5-11-2)</div>
+        <div class="db-card-desc">Same tonkotsu lineage as Ichiran. Zero queue. This is where the locals go instead of standing in a two-hour tourist line for the exact same quality. The best-kept open secret in the whole neighbourhood.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Kiwami-ya Shibuya PARCO <span class="pill pill-halal">Halal Menu</span></div>
+        <div class="db-card-addr">15-1 Udagawacho, Shibuya PARCO B1F (東京都渋谷区宇田川町15-1 渋谷PARCO B1F)</div>
+        <div class="db-card-desc">Cook your own premium hamburg steak on a personal iron plate at the table. Halal-compatible menu options available — one of the very few quality meat restaurants in Shibuya genuinely accessible to halal travelers.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Eric South Masala Diner <span class="pill pill-local">Local Fav</span></div>
+        <div class="db-card-addr">6-19-17 Jingumae, Shibuya (東京都渋谷区神宮前6-19-17)</div>
+        <div class="db-card-desc">Serious South Indian curry and biryani. The spice sourcing is impeccable, the thali sets are enormous, and the understanding of South Indian cuisine is the real deal. Skip the sushi for this — you won't regret it.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Gyukatsu Motomura Harajuku</div>
+        <div class="db-card-addr">3-23-2 Jingumae, Shibuya (東京都渋谷区神宮前3-23-2)</div>
+        <div class="db-card-desc">Breaded beef cutlet served rare — you finish it to your preference on a personal iron plate. The interactive concept is simple but brilliant. International visitors consistently call this their best Tokyo meal.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Tonkatsu Maisen Aoyama</div>
+        <div class="db-card-addr">4-8-5 Jingumae, Shibuya (東京都渋谷区神宮前4-8-5)</div>
+        <div class="db-card-desc">The tonkatsu standard against which everything else is measured. Housed in a converted former public bathhouse — the soaring ceiling is half the experience. The pork is so tender it cuts with chopsticks.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Shibuya Nonbei Yokocho <span class="pill pill-local">Cinematic Alley</span></div>
+        <div class="db-card-addr">1-25 Shibuya, Shibuya (東京都渋谷区渋谷1-25)</div>
+        <div class="db-card-desc">A narrow Showa-era alley of yakitori stalls and tiny bars, inexplicably surviving ten meters from the Scramble Crossing. Every first-time visitor stops and says "this looks like a movie set." It does. It's real.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Taishu Shokudo BEETLE Harajuku <span class="pill pill-diner">Daytime Drinking</span></div>
+        <div class="db-card-addr">1-14-30 Jingumae, Shibuya (東京都渋谷区神宮前1-14-30)</div>
+        <div class="db-card-desc">A neo-taishu izakaya in a basement directly opposite Harajuku Station. Daytime drinking is not just tolerated — it's encouraged. Oden, yakitori, cold beer. The most honest place to eat in all of Harajuku.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Jikasei MENSHO PARCO <span class="pill pill-vegan">Vegan Ramen</span></div>
+        <div class="db-card-addr">15-1 Udagawacho, Shibuya PARCO B1F (東京都渋谷区宇田川町15-1 PARCO B1F)</div>
+        <div class="db-card-desc">The vegan and vegetarian ramen answer inside Shibuya PARCO. Carefully made, deeply satisfying broth without a drop of meat or dairy. The go-to redirect for health-conscious travelers and mixed groups.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Nagasaki Hanten Shibuya <span class="pill pill-local">★ Local Insider Pick</span></div>
+        <div class="db-card-addr">2-10-12 Dogenzaka, Shibuya (東京都渋谷区道玄坂2-10-12)</div>
+        <div class="db-card-desc">A gritty, deeply nostalgic Showa-era Chinese diner tucked away in Dogenzaka's back alleys. Their signature Sara-Udon noodles and Champon are a masterclass in local Tokyo comfort food — the kind of place that exists for the neighbourhood, not for the algorithm.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">PIZZA SLICE Shibuya <span class="pill pill-local">★ Local Insider Pick</span></div>
+        <div class="db-card-addr">1-3 Sarugakucho, Shibuya (東京都渋谷区猿楽町1-3)</div>
+        <div class="db-card-desc">A flawless, 100% faithful recreation of a gritty New York City pizza joint, positioned on the Shibuya/Daikanyama border. Grab a massive slice of pepperoni, wash it down with a Coke, and you have the most stylish piece of street food in all of Tokyo.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">PIZZANISTA! Tokyo</div>
+        <div class="db-card-addr">5-28-7 Jingumae, Shibuya (東京都渋谷区神宮前5-28-7)</div>
+        <div class="db-card-desc">The Tokyo outpost of the iconic LA skate-pizza brand founded by a skateboarding legend. Located behind Cat Street, it remains a raw cultural hub where skate aesthetics and heavy junk food collide in the best possible way.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Mikkeller Tokyo <span class="pill pill-local">★ Global Hub</span></div>
+        <div class="db-card-addr">2-19-1 Dogenzaka, Shibuya (東京都渋谷区道玄坂2-19-1)</div>
+        <div class="db-card-desc">Tucked deep into the neon-soaked alleys of Dogenzaka/Hyakkenchou. This open-front craft beer shrine functions as Shibuya's ultimate cross-cultural watering hole. Elite Scandinavian taps meet raw Tokyo street energy — perfect right before hitting WOMB.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ DATABASE: COFFEE ═══ -->
+<section class="db-section">
+  <div class="container">
+    <h2 class="section-title">珈 · Coffee<br><em>Culture</em></h2>
+    <span class="red-line"></span>
+    <p class="db-intro">20+ cafés mapped across four neighborhoods — from Norwegian third-wave roasters to a speakeasy bar hidden behind an espresso machine.</p>
+    <div class="db-grid">
+      <div class="db-card">
+        <div class="db-card-name">JANAI COFFEE <span class="pill pill-speakeasy">★ Speakeasy</span></div>
+        <div class="db-card-addr">2-3-13 Ebisuminami, Shibuya (東京都渋谷区恵比寿南2-3-13)</div>
+        <div class="db-card-desc">At first glance, it's just a minimalist coffee stand. But solve the secret riddle on their official website before you visit, whisper the code at the counter, and a hidden door reveals a full speakeasy bar concealed behind it. Tokyo's ultimate hidden room.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Fuglen Tokyo <span class="pill pill-local">Creator's Shrine</span></div>
+        <div class="db-card-addr">1-16-11 Tomigaya, Shibuya (東京都渋谷区富ヶ谷1-16-11)</div>
+        <div class="db-card-desc">Oslo's most beloved café transplanted into a quiet Shibuya side street. Vintage Norwegian furniture, light-roast precision coffee, and a clientele of architects, creatives, and jet-lagged cultural explorers who found the right place.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">THE ROASTERY by NOZY COFFEE</div>
+        <div class="db-card-addr">5-17-13 Jingumae, Shibuya (東京都渋谷区神宮前5-17-13)</div>
+        <div class="db-card-desc">Cat Street's coffee anchor. Single-origin only — every cup is a specific farm, a specific harvest, a specific flavour story. The circular counter puts you face-to-face with the barista. Ask questions. That's the point.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">STREAMER COFFEE Shibuya</div>
+        <div class="db-card-addr">1-20-28 Shibuya, Shibuya (東京都渋谷区渋谷1-20-28)</div>
+        <div class="db-card-desc">World-competition-level free-pour latte art in a raw concrete space dripping with skate culture. The coffee is genuinely elite. The room looks like a skatepark designed by someone who also loved espresso.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Saruta-hiko Coffee Ebisu Flagship <span class="pill pill-local">Origin Story</span></div>
+        <div class="db-card-addr">1-6-6 Ebisu, Shibuya (東京都渋谷区恵比寿1-6-6)</div>
+        <div class="db-card-desc">Where the Saruta-hiko chain started — a tiny stand with just a few seats that has served, by locals' accounts, the best single cup in Tokyo for years. The origin store. Everything downstream began here.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Blue Bottle Coffee Daikanyama</div>
+        <div class="db-card-addr">20-13 Sarugakucho, Shibuya — Forestgate Daikanyama (東京都渋谷区猿楽町20-13 Forestgate Daikanyama)</div>
+        <div class="db-card-desc">Glass, timber, and a sense of calm that Shibuya never allows. Each cup dripped to order. The Forestgate location is one of the most architecturally pleasing coffee spaces in all of Tokyo.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Blue Bottle Coffee Shibuya</div>
+        <div class="db-card-addr">1-7-3 Jinnan, Shibuya — Inside Kitaya Park (東京都渋谷区神南1-7-3)</div>
+        <div class="db-card-desc">A glass-and-steel pavilion inside a public park — one of the most Instagrammed coffee buildings in Tokyo, for good reason. Come morning, find a bench, and drink something excellent.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">ONIBUS COFFEE Nakameguro</div>
+        <div class="db-card-addr">2-14-1 Kamimeguro, Meguro (東京都目黒区上目黒2-14-1)</div>
+        <div class="db-card-desc">An old house on the train tracks converted into a specialty roaster. The aesthetic is so effortlessly cool that it regularly goes viral internationally — and then visitors arrive and find the coffee is genuinely extraordinary too.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">GARDEN HOUSE CRAFTS Daikanyama</div>
+        <div class="db-card-addr">13-1 Daikanyamacho, Shibuya — Log Road (東京都渋谷区代官山町13-1 LOG ROAD DAIKANYAMA)</div>
+        <div class="db-card-desc">Inside the old train-track redevelopment of Log Road. Fresh-baked house sourdough, careful drip coffee, and a terrace where the morning actually feels like morning. The softest start to Day Two.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">MONKEY CAFE / GALLERY <span class="pill pill-arch">Architecture Stop</span></div>
+        <div class="db-card-addr">12-8 Sarugakucho, Shibuya (東京都渋谷区猿楽町12-8)</div>
+        <div class="db-card-desc">A spiral architectural intervention of a café — the structure itself is the artwork. Sit surrounded by rotating gallery exhibitions and drink hand-drip coffee. The kind of place you photograph and then photograph again.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Ralph's Coffee Omotesando</div>
+        <div class="db-card-addr">4-25-15 Jingumae, Shibuya (東京都渋谷区神宮前4-25-15)</div>
+        <div class="db-card-desc">Ralph Lauren's café — which sounds like a concept until you're inside it and everything just works. The coffee is excellent, the styling is immaculate, and it's the perfect launch pad for a Cat Street / Harajuku run.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">ABOUT LIFE COFFEE BREWERS</div>
+        <div class="db-card-addr">1-17-11 Dogenzaka, Shibuya (東京都渋谷区道玄坂1-17-11)</div>
+        <div class="db-card-desc">Shibuya's defining coffee-counter culture. Rotating guest roasters, quick service, zero pretension. The model for what a neighbourhood espresso bar should be — you're in, you're served something excellent, you're out.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">SYNdicate cafe Harajuku</div>
+        <div class="db-card-addr">1-10-34 Jingumae, Shibuya (東京都渋谷区神宮前1-10-34)</div>
+        <div class="db-card-desc">A DJ-booth-equipped basement café hiding behind Takeshita Street. Music, culture, coffee — all in one underground room. The crossroads between the creative scene that makes Harajuku actually interesting and the tourist zone above it.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">ANAKUMA CAFE Harajuku <span class="pill pill-sns">SNS Viral</span></div>
+        <div class="db-card-addr">1-23-28 Jingumae, Shibuya (東京都渋谷区神宮前1-23-28)</div>
+        <div class="db-card-desc">A hand reaches through a hole in the wall and passes you your coffee. Conceptually absurd, totally Harajuku, extremely photogenic. The bear paw delivery system has driven thousands of posts — it's a gimmick, but it works.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Kohii Sakan Tsudoi Harajuku</div>
+        <div class="db-card-addr">1-13-11 Jingumae, Shibuya (東京都渋谷区神宮前1-13-11)</div>
+        <div class="db-card-desc">An upscale kissaten — Japan's classic coffee salon — in the heart of Harajuku's chaos. Siphon-brewed coffee served with five-star hotel hospitality. The antidote to every overstimulating thing outside its door.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">WHITE GLASS COFFEE</div>
+        <div class="db-card-addr">23-18 Sakuragaokacho, Shibuya (東京都渋谷区桜丘町23-18)</div>
+        <div class="db-card-desc">A roaster café wrapped in greenery with a beautiful terrace — beans roasted in-house, bread baked daily. The kind of Shibuya spot you stumble onto by taking the wrong turn and then return to on purpose.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">KOPI KALYAN Tokyo</div>
+        <div class="db-card-addr">6-15-14 Jingumae, Shibuya (東京都渋谷区神宮前6-15-14)</div>
+        <div class="db-card-desc">Indonesian premium third-wave coffee in a beautifully designed Asian-interior space. The Southeast Asian flavour profiles — sweet, aromatic, deeply complex — are a genuine counterpoint to the European roast tradition.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Saruta-hiko Coffee The Bridge — Harajuku Station</div>
+        <div class="db-card-addr">1-14-14 Jingumae, Shibuya — Harajuku Station 4F (東京都渋谷区神宮前1-14-14 原宿駅 4F)</div>
+        <div class="db-card-desc">Station-connected and designed around the idea of Japan at its best. Premium drip coffee and limited store-exclusive blends. The ideal survival rest stop when the Harajuku streets have taken everything from you.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">COZZYY COFFEE NEWYORK Ebisu</div>
+        <div class="db-card-addr">1-8-11 Ebisunishi, Shibuya (東京都渋谷区恵比寿西1-8-11)</div>
+        <div class="db-card-desc">New York street-corner energy reconstructed in Ebisu. Dark, powerful espresso and a space designed for serious working or serious reading — not for lingering over matcha lattes. Grown-up coffee for grown-up people.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">WOODBERRY COFFEE Shibuya</div>
+        <div class="db-card-addr">2-20-18 Higashi, Shibuya (東京都渋谷区東2-20-18)</div>
+        <div class="db-card-desc">Organic, sustainable, and genuinely off the tourist circuit. An industrial-meets-natural space at the quieter edge of Shibuya. The coffee is clean, the vibe is calm, and the city feels very far away.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Alaska zweit <span class="pill pill-vegan">★ Organic Sanctuary</span></div>
+        <div class="db-card-addr">2-41-17 Ohashi, Meguro (東京都目黒区大橋2-41-17)</div>
+        <div class="db-card-desc">An absolute staple of the local creative scene, hidden on the border of Nakameguro. 100% plant-based artisanal baked goods, rich curries, and organic plates. The warm wood interior and record-store vibe draw global visual artists seeking a true Tokyo pause.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ DATABASE: SWEET PILGRIMAGE ═══ -->
+<section class="db-section">
+  <div class="container">
+    <span class="section-label">§ 04 — Specialized Chapter</span>
+    <h2 class="section-title">甘 · Sweet<br><em>Pilgrimage</em></h2>
+    <span class="red-line"></span>
+    <p class="db-intro">Tokyo's soufflé pancake scene is a global phenomenon with no Western equivalent. Harajuku's crepe culture invented the modern street-food format. This chapter routes the entire sugar circuit — from artisanal French patisseries to legendary lava cheesecake labs.</p>
+    <div class="db-grid">
+      <div class="db-card">
+        <div class="db-card-name">FLIPPER'S Shibuya <span class="pill pill-sweet">Soufflé Icon</span></div>
+        <div class="db-card-addr">1-15-5 Jinnan, Shibuya (東京都渋谷区神南1-15-5)</div>
+        <div class="db-card-desc">The soufflé pancake that broke the internet — so impossibly light and trembling that you feel guilty touching it with a fork. One bite and the entire concept of a "regular" pancake becomes irrelevant.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">MICASADECO &amp; CAFE Jingumae <span class="pill pill-sweet">Ricotta Legend</span></div>
+        <div class="db-card-addr">6-13-2 Jingumae, Shibuya (東京都渋谷区神宮前6-13-2)</div>
+        <div class="db-card-desc">The ricotta cheese pancake pilgrimage site. Wobbling, trembling, genuinely jiggly — the texture is something no one describes accurately in advance. Every food blogger who visits Tokyo ends up here. Now you understand why.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Shiawase no Pancake Shibuya <span class="pill pill-sweet">Manuka Honey</span></div>
+        <div class="db-card-addr">1-18-8 Dogenzaka, Shibuya (東京都渋谷区道玄坂1-18-8)</div>
+        <div class="db-card-desc">Japan's most decorated fluffy pancake brand. The New Zealand manuka honey whipped butter that arrives alongside the stack is worth the trip on its own. This is the benchmark everything else is measured against.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">BELTZ <span class="pill pill-sweet">Basque Cake</span></div>
+        <div class="db-card-addr">5-2-18 Hiroo, Shibuya (東京都渋谷区広尾5-2-18)</div>
+        <div class="db-card-desc">Torched black on the outside, molten within — the Basque burnt cheesecake done with Japanese precision and premium ingredients. The packaging is gallery-worthy. This is the best souvenir you can carry out of Ebisu.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">JAPANESE ICE OUCA <span class="pill pill-sweet">Wa-Sweets</span></div>
+        <div class="db-card-addr">1-6-6 Ebisu, Shibuya (東京都渋谷区恵比寿1-6-6)</div>
+        <div class="db-card-desc">Japanese seasonal ingredients — matcha, hojicha, kuromitsu, wagashi — rebuilt as beautifully plated ice cream. The visual presentation rivals any dessert in the city. Each flavour is a lesson in Japanese ingredient culture.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Patisserie Les Annees Folles Ebisu <span class="pill pill-sweet">Award-Winning</span></div>
+        <div class="db-card-addr">1-21-3 Ebisunishi, Shibuya (東京都渋谷区恵比寿西1-21-3)</div>
+        <div class="db-card-desc">Multi-award-winning classical French pâtisserie with a contemporary Japanese sensibility. The tarts and entremets are built with technical precision that would be at home on any Paris counter. The best takeout gift in the district.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">THE MALASADA TOKYO Ebisu</div>
+        <div class="db-card-addr">1-15-12 Ebisunishi, Shibuya (東京都渋谷区恵比寿西1-15-12)</div>
+        <div class="db-card-desc">Hawaii's signature fried doughnut, made fresh to order. Crispy outside, pillowy and yielding within. The malasada craze hit Tokyo hard and this Ebisu specialist is where you go to understand why.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Amstramgram Ebisu</div>
+        <div class="db-card-addr">1-30-9 Ebisunishi, Shibuya (東京都渋谷区恵比寿西1-30-9)</div>
+        <div class="db-card-desc">A tiny jewel box of a shop baked fresh every day. Seasonal fruit tarts with impossibly precise pastry work. Between Daikanyama and Ebisu — the ideal stop for an afternoon sugar break that doesn't feel like a tourist decision.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Espresso D Works Ebisu</div>
+        <div class="db-card-addr">1-22-19 Ebisu, Shibuya (東京都渋谷区恵比寿1-22-19)</div>
+        <div class="db-card-desc">The late-night dessert answer. Open late, serves proper espresso alongside excellent pancakes and parfaits. When the serious clubs and bars have closed but you need one more thing — this is where you end up, and you're glad you did.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Asakusa Chaya Tabanenoshi Harajuku <span class="pill pill-sweet">Matcha Crepe</span></div>
+        <div class="db-card-addr">1-14-30 Jingumae, Shibuya (東京都渋谷区神宮前1-14-30)</div>
+        <div class="db-card-desc">Kakegawa premium matcha — Japan's finest tea-growing region — folded into a beautifully presented Japanese-style crepe. Traditional culture and Harajuku street food in a single bite. The sophisticated alternative to the rainbow crepe towers next door.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">SWEET PALACE Crepes Harajuku <span class="pill pill-sns">SNS Icon</span></div>
+        <div class="db-card-addr">1-16-4 Jingumae, Shibuya (東京都渋谷区神宮前1-16-4)</div>
+        <div class="db-card-desc">Dead centre of Takeshita Street. The crepe towers are deliberately enormous and deliberately absurd — this is Harajuku at its most maximalist. Standing here eating one is, undeniably, part of the experience.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Sweet Box Crepes Harajuku <span class="pill pill-sweet">200+ Combos</span></div>
+        <div class="db-card-addr">1-17-5 Jingumae, Shibuya (東京都渋谷区神宮前1-17-5)</div>
+        <div class="db-card-desc">Over 200 topping combinations, fresh seasonal fruit, and an exceptional chewy batter. The premium-quality version of the Harajuku crepe — the one where you realise there's craft behind all the Instagram colour.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Ivorish Shibuya</div>
+        <div class="db-card-addr">3-3 Udagawacho, Shibuya (東京都渋谷区宇田川町3-3)</div>
+        <div class="db-card-desc">French toast as the menu's sole purpose. Sweet versions, savoury versions, every calibration of bread texture and egg custard density thought through completely. The most single-minded dessert concept in Shibuya — and it works.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Brasserie Viron Shibuya</div>
+        <div class="db-card-addr">33-1 Udagawacho, Shibuya (東京都渋谷区宇田川町33-1)</div>
+        <div class="db-card-desc">A French brasserie that imports its flour directly from France and takes its baguettes more seriously than most boulangeries in Paris do. Classic patisserie, perfect crêpes, a room that feels transplanted from the 6th arrondissement.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">yellow Shibuya PARCO</div>
+        <div class="db-card-addr">15-1 Udagawacho, Shibuya PARCO B1F (東京都渋谷区宇田川町15-1 渋谷PARCO B1F)</div>
+        <div class="db-card-desc">French pastry traditions run through a contemporary Tokyo street-culture filter. Inside PARCO's basement cultural zone — an edgy, minimal space where the sweets feel as considered as the fashion upstairs.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">YOLO cafe&amp;bar Shibuya <span class="pill pill-night">DJ Bar at Night</span></div>
+        <div class="db-card-addr">1-10-7 Shibuya, Shibuya (東京都渋谷区渋谷1-10-7)</div>
+        <div class="db-card-desc">Daytime café, night-time DJ bar. Street art on every surface, modern parfaits and croffles on the menu, a playlist that actually slaps. The rare sweet spot that works at 2pm and at midnight equally well.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">I'm d'onut? Shibuya <span class="pill pill-sns">Line Culture</span></div>
+        <div class="db-card-addr">2-9-1 Shibuya, Shibuya (東京都渋谷区渋谷2-9-1)</div>
+        <div class="db-card-desc">The "raw doughnut" — a Japanese innovation in which the inside stays deliberately soft, almost creamy, while the outside is fully cooked. The texture is unlike anything in the Western doughnut tradition. Worth the inevitable queue.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ DATABASE: CLUBS & BARS ═══ -->
+<section class="db-section">
+  <div class="container">
+    <h2 class="section-title">夜 · Clubs<br><em>&amp; Bars</em></h2>
+    <span class="red-line"></span>
+    <p class="db-intro">Tokyo's nightlife circuit mapped and sequenced — from the warm-up lounge to the main room. Every venue with its exact address and the intel that tells you when to arrive, who to expect, and what genre runs the floor.</p>
+    <div class="db-grid">
+      <div class="db-card">
+        <div class="db-card-name">TRUNK (HOTEL) CAT STREET <span class="pill pill-local">★ Local Insider Pick</span></div>
+        <div class="db-card-addr">5-31 Jingumae, Shibuya (東京都渋谷区神宮前5-31)</div>
+        <div class="db-card-desc">Positioned perfectly on the Shibuya–Harajuku border, this boutique hotel's 1F TRUNK (LOUNGE) is Tokyo's premier pre-club warm-up destination. By night, the lobby draws DJs, fashion creatives, and cultural explorers from across the globe — the room where every interesting night in Tokyo seems to start.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">WOMB Shibuya <span class="pill pill-night">World-Ranked</span></div>
+        <div class="db-card-addr">2-16 Maruyamacho, Shibuya (東京都渋谷区円山町2-16)</div>
+        <div class="db-card-desc">The world-ranked techno and house institution. A chest-shaking four-floor sound system, a mirror ball the size of a small car, and a main room that turns strangers into a unified crowd. If you're in Tokyo for electronic music, this is the room.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">HARLEM Shibuya</div>
+        <div class="db-card-addr">2-4 Maruyamacho, Shibuya (東京都渋谷区円山町2-4)</div>
+        <div class="db-card-desc">Japan's premier hip-hop club. The lineage runs deep — this room has hosted the most important hip-hop nights in Japanese history. Still the first call for international heads who want to feel how Tokyo hears the culture.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Shibuya OIRAN <span class="pill pill-local">Warm-Up Bar</span></div>
+        <div class="db-card-addr">2-22-6 Dogenzaka, Shibuya (東京都渋谷区道玄坂2-22-6)</div>
+        <div class="db-card-desc">The warm-up bar of choice for Tokyo's DJ and producer community. Quality electronic music, strong drinks, and a room where the global creative set inevitably converges before the main event. No cover on most nights — simply walk in.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">Bar Trench Ebisu</div>
+        <div class="db-card-addr">1-5-8 Ebisunishi, Shibuya (東京都渋谷区恵比寿西1-5-8)</div>
+        <div class="db-card-desc">On multiple world's best bar lists and still somehow feels like a secret. The bookshelf door entrance. The impossibly precise cocktails. The European speakeasy aesthetic that no Tokyo imitator has managed to replicate. Go late, dress well, say nothing.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">LIQUIDROOM Live Legends</div>
+        <div class="db-card-addr">3-16-6 Higashi, Shibuya (東京都渋谷区東3-16-6)</div>
+        <div class="db-card-desc">The live music institution that has defined Ebisu's cultural identity for decades. International artists treat a LIQUIDROOM booking as a milestone. The sound is punishing in the best sense, the crowd is serious, and every night here feels like it matters.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">DJ Bar Bridge Shibuya</div>
+        <div class="db-card-addr">1-25-6 Shibuya — Parkside Bldg 10F (東京都渋谷区渋谷1-25-6 渋谷パークサイド共同ビル 10F)</div>
+        <div class="db-card-desc">Penthouse-level DJ bar directly above the Scramble Crossing, running Rey Audio speakers — one of the finest high-fidelity systems in any bar in Tokyo. House and disco at altitude, with the city spread out below. This is the golden-hour bar.</div>
+      </div>
+      <div class="db-card">
+        <div class="db-card-name">JANAI COFFEE Speakeasy <span class="pill pill-speakeasy">★ Speakeasy</span></div>
+        <div class="db-card-addr">2-3-13 Ebisuminami, Shibuya (東京都渋谷区恵比寿南2-3-13)</div>
+        <div class="db-card-desc">It presents as a minimalist coffee stand. The secret: solve the riddle on their official website, walk in, whisper the code at the counter, and a concealed door opens into a full hidden bar. Tokyo's most theatrical drinking experience.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ ITINERARY ═══ -->
+<section class="section">
+  <div class="container">
+    <span class="section-label">§ 05 — The 2-Day Bible Itinerary</span>
+    <h2 class="section-title">Two Perfect Days.<br><em>Fully Sequenced.</em></h2>
+    <span class="red-line"></span>
+    <p style="max-width:580px;color:rgba(245,242,237,.52);font-size:15px;line-height:1.8">Every stop is routed to minimize walking, maximize discovery, and leave room for the unplanned moments that define a great Tokyo trip. Smoking stops, restroom checkpoints, sweet breaks, and vegan alternatives baked into every block.</p>
+    <div class="itinerary-grid">
+      <div class="day-card">
+        <div class="day-label">01</div>
+        <div class="day-title">Street Culture, Vinyl & Sonic Nights</div>
+        <div class="day-theme">Harajuku → Shibuya</div>
+        <div class="stop"><div class="stop-time">10:00 AM</div><div><div class="stop-name">Ralph's Coffee Omotesando</div><div class="stop-note">Premium espresso on Omotesando Ave. Fuel up before the madness begins.</div></div></div>
+        <div class="stop"><div class="stop-time">11:00 AM</div><div><div class="stop-name">Cat Street Streetwear Run <span class="pill pill-local">Local Route</span></div><div class="stop-note">Supreme Harajuku → NEIGHBORHOOD → NOAH → Human Made PARCO. Stussy on drop days — mornings only.</div></div></div>
+        <div class="stop"><div class="stop-time">12:30 PM</div><div><div class="stop-name">Laforet 4F Outdoor Deck <span class="pill pill-smoke">🚬 Legal Zone</span></div><div class="stop-note">Best mid-Harajuku smoking stop. Designated zone, clean, Cat Street view.</div></div></div>
+        <div class="stop"><div class="stop-time">1:00 PM</div><div><div class="stop-name">Menya GAGA Omotesando <span class="pill pill-local">★ Secret Gem</span></div><div class="stop-note">Same tonkotsu roots as Ichiran. Zero queue. This is where locals eat instead. Vegan group? Kyushu Jangara is two minutes away.</div></div></div>
+        <div class="stop"><div class="stop-time">2:30 PM</div><div><div class="stop-name">Shibuya PARCO Deep Dive <span class="pill pill-wc">🚽 Best WC</span></div><div class="stop-note">NUBIAN (3F) → Union Record (B1F) → yellow for a fast sweet fix → Nintendo floors. PARCO has the best restrooms in the whole area.</div></div></div>
+        <div class="stop"><div class="stop-time">4:30 PM</div><div><div class="stop-name">The Great Vinyl Hunt — Udagawacho</div><div class="stop-note">Manhattan Records → HMV record shop → Disk Union multi-floor labyrinth. Budget 90 minutes minimum here.</div></div></div>
+        <div class="stop"><div class="stop-time">6:30 PM</div><div><div class="stop-name">Dinner at Nagasaki Hanten <span class="pill pill-local">★ Local Pick</span></div><div class="stop-note">Showa-era Chinese diner buried in Dogenzaka's back alleys. Sara-Udon noodles, zero tourists, maximum soul. The best dinner decision you'll make all trip.</div></div></div>
+        <div class="stop"><div class="stop-time">8:30 PM</div><div><div class="stop-name">Big Love Records Bar <span class="pill pill-local">★ Pre-Club</span></div><div class="stop-note">Craft beer at the counter while rare indie tracks spin. The ritual pre-club warm-up.</div></div></div>
+        <div class="stop"><div class="stop-time">10:00 PM</div><div><div class="stop-name">Mikkeller Tokyo → WOMB <span class="pill pill-night">Nightlife King</span></div><div class="stop-note">Grab a craft beer at Mikkeller's open alley counter to meet the global crowd, then step right into WOMB — world-ranked techno temple.</div></div></div>
+      </div>
+      <div class="day-card">
+        <div class="day-label">02</div>
+        <div class="day-title">Design, Coffee, Sweets & The Perfect Days Tour</div>
+        <div class="day-theme">Daikanyama → Ebisu</div>
+        <div class="stop"><div class="stop-time">11:00 AM</div><div><div class="stop-name">Eric South Masala Diner <span class="pill pill-local">Spice Kick</span></div><div class="stop-note">Near Miyashita Park. Exceptional South Indian curry and biryani. Skip the sushi today — this is better.</div></div></div>
+        <div class="stop"><div class="stop-time">1:00 PM</div><div><div class="stop-name">Daikanyama T-SITE (Tsutaya Books)</div><div class="stop-note">One of the world's most beautiful bookstores. Design books, rare ZINEs, international architecture magazines. Budget 60 minutes.</div></div></div>
+        <div class="stop"><div class="stop-time">2:30 PM</div><div><div class="stop-name">Alaska zweit — Cultural Vegan Break <span class="pill pill-vegan">Vegan Pick</span></div><div class="stop-note">Indie-vibed organic refuge for legendary plant-based sweets and coffee, highly favored by international designers.</div></div></div>
+        <div class="stop"><div class="stop-time">3:30 PM</div><div><div class="stop-name">Sweet Pilgrimage Stop <span class="pill pill-sweet">Sweet</span></div><div class="stop-note">FLIPPER'S for the soufflé pancake (arrive 30 min before the biggest queue) or BELTZ near Hiroo for the lava basque cheesecake.</div></div></div>
+        <div class="stop"><div class="stop-time">5:00 PM</div><div><div class="stop-name">Log Road Daikanyama Stroll <span class="pill pill-wc">🚽 Great WC</span></div><div class="stop-note">Cottage-like wooden path on old train tracks. Supreme Daikanyama inside Log Road. Spacious clean restrooms throughout.</div></div></div>
+        <div class="stop"><div class="stop-time">6:30 PM</div><div><div class="stop-name">The Perfect Days Restroom Tour — Ebisu <span class="pill pill-wc">Architecture Stop</span></div><div class="stop-note">Kashiwa Sato's all-white touchless cube at Ebisu West Exit — the public toilet from Wim Wenders' award-winning film. Genuinely unmissable.</div></div></div>
+        <div class="stop"><div class="stop-time">7:00 PM</div><div><div class="stop-name">Dinner at Surakkan Ebisu</div><div class="stop-note">Premium Korean dining — dak-hanmari whole chicken soup and high-grade grilled meats. Counter seats available without reservation.</div></div></div>
+        <div class="stop"><div class="stop-time">9:30 PM</div><div><div class="stop-name">JANAI COFFEE Speakeasy <span class="pill pill-speakeasy">Secret Bar</span></div><div class="stop-note">Solve the website riddle before you arrive, walk in, whisper the code at the counter, and drink in Tokyo's most surprising hidden bar.</div></div></div>
+        <div class="stop"><div class="stop-time">Late</div><div><div class="stop-name">Bar Trench or LIQUIDROOM <span class="pill pill-night">Final Night</span></div><div class="stop-note">Bar Trench — behind a bookshelf door, multiple world's best bar lists. LIQUIDROOM for live legends keeping Tokyo's electronic culture alive.</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TROUBLESHOOT ═══ -->
+<section class="section">
+  <div class="container">
+    <span class="section-label">§ 05 — Survival Intelligence</span>
+    <h2 class="section-title">Every Wall.<br><em>Already Solved.</em></h2>
+    <span class="red-line"></span>
+    <p style="max-width:580px;color:rgba(245,242,237,.52);font-size:15px;line-height:1.8">The four most common ways Tokyo trips go wrong — and the local solutions that take years to learn. This guide tells you before you need to find out the hard way.</p>
+    <div class="trouble-grid">
+      <div class="trouble-card"><div class="trouble-header"><div class="trouble-area">Shibuya Station</div><span class="trouble-tag">Navigation</span></div><div class="trouble-problem">A six-level underground maze that swallows tourists on arrival. Most exit the wrong side and spend 20 minutes doubling back.</div><div class="trouble-solution"><strong>The local move:</strong> Don't navigate underground. Surface first, open Google Maps, walk. For Harajuku or Daikanyama, skip the train entirely — Cat Street and Ura-Daikanyama's backstreets are faster, more scenic, and 100% more culturally interesting than any subway.</div></div>
+      <div class="trouble-card"><div class="trouble-header"><div class="trouble-area">Harajuku</div><span class="trouble-tag">Cash & Manners</span></div><div class="trouble-problem">The best small shops are still cash-only. Almost no street-level trash cans exist. Tourists get caught with neither cash nor anywhere to put their wrapper.</div><div class="trouble-solution"><strong>The local move:</strong> Pull ¥5,000–¥10,000 from the 7-Eleven ATM before you enter. Always carry a small plastic bag — it's standard local practice. For trash emergencies, MEGA Don Quijote has bins inside and is on every route.</div></div>
+      <div class="trouble-card"><div class="trouble-header"><div class="trouble-area">Ebisu / Nakameguro</div><span class="trouble-tag">Language & Reservations</span></div><div class="trouble-problem">The best local dining and cafe spots are tucked away with Japanese-only menus and zero English-speaking staff at the counter.</div><div class="trouble-solution"><strong>The local move:</strong> Google Lens translates any menu in real time. <em>"Kore-wo-kudasai"</em> while pointing gets you served with a smile at 99% of local spots. Open-door spots like Alaska zweit and Surakkan require zero complex Japanese.</div></div>
+      <div class="trouble-card"><div class="trouble-header"><div class="trouble-area">Daikanyama</div><span class="trouble-tag">Dietary Restrictions</span></div><div class="trouble-problem">A beautiful neighbourhood with almost no vegan, halal, or gluten-free options among its independent cafés and restaurants.</div><div class="trouble-solution"><strong>The local move:</strong> Instead of searching endlessly in central Daikanyama, follow the Bible's route straight to <strong>Alaska zweit</strong> for exceptional vegan dining, or route back through Shibuya PARCO B1F (Jikasei MENSHO for vegan ramen) where everyone eats together with no compromises.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ EMERGENCY CARD ═══ -->
+<section class="emergency-section">
+  <div class="container">
+    <span class="section-label">§ 06 — Emergency Quick Card</span>
+    <h2 class="section-title">Screenshot This.<br><em>Save It. Use It.</em></h2>
+    <span class="red-line"></span>
+    <p class="emergency-intro">Formatted for your phone's lock screen. When something goes wrong — medical, lost property, police, language barrier — this is the one page you open. Works with zero signal, zero data, zero battery anxiety.</p>
+    <div class="emergency-grid">
+      <div class="em-card"><div class="em-card-title"><span>🚨</span>Emergency Calls</div><div class="em-row"><span class="em-label">Ambulance / Fire</span><span class="em-value em-highlight">119</span></div><div class="em-row"><span class="em-label">Police</span><span class="em-value em-highlight">110</span></div><div class="em-row"><span class="em-label">English Helpline</span><span class="em-value">0570-000-911</span></div><div class="em-row"><span class="em-label">Ambulance phrase</span><span class="em-value">Kyukyusha</span></div><div class="em-row"><span class="em-label">Police phrase</span><span class="em-value">Keisatsu</span></div></div>
+      <div class="em-card"><div class="em-card-title"><span>🏥</span>Multilingual Hospitals</div><div class="em-row"><span class="em-label">Hiroo Hospital 24/7</span><span class="em-value">03-3444-1181</span></div><div class="em-row"><span class="em-label">Sanno Hospital (EN)</span><span class="em-value">03-3402-3151</span></div><div class="em-row"><span class="em-label">Jingumae Clinic</span><span class="em-value">03-3406-0555</span></div><div class="em-row"><span class="em-label">Hiroo location</span><span class="em-value">Ebisu / Hiroo area</span></div></div>
+      <div class="em-card"><div class="em-card-title"><span>💳</span>Card Freeze Hotlines</div><div class="em-row"><span class="em-label">VISA (toll-free)</span><span class="em-value">00531-11-1555</span></div><div class="em-row"><span class="em-label">Mastercard</span><span class="em-value">00531-11-3886</span></div><div class="em-row"><span class="em-label">AMEX</span><span class="em-value">0120-020-120</span></div><div class="em-row"><span class="em-label">All lines</span><span class="em-value">24/7 · Toll-free</span></div></div>
+      <div class="em-card"><div class="em-card-title"><span>🗺️</span>Key KOBAN Locations</div><div class="em-row"><span class="em-label">Shibuya Crossing</span><span class="em-value">Hachiko Exit · Right</span></div><div class="em-row"><span class="em-label">Harajuku Station</span><span class="em-value">Takeshita Exit · Front</span></div><div class="em-row"><span class="em-label">Ebisu Station</span><span class="em-value">West Exit · Red light</span></div><div class="em-row"><span class="em-label">Lost passport</span><span class="em-value">Get KOBAN report first</span></div></div>
+      <div class="em-card"><div class="em-card-title"><span>🚆</span>Lost on the Train</div><div class="em-row"><span class="em-label">JR East (EN line)</span><span class="em-value">050-2016-1603</span></div><div class="em-row"><span class="em-label">Tokyo Metro</span><span class="em-value">0120-104-106</span></div><div class="em-row"><span class="em-label">JR hours</span><span class="em-value">10:00–18:00</span></div><div class="em-row"><span class="em-label">Metro</span><span class="em-value">Customer center</span></div></div>
+      <div class="em-card"><div class="em-card-title"><span>💬</span>Survival Phrases</div><div class="em-row"><span class="em-label">This one please</span><span class="em-value em-highlight">Kore-wo-kudasai</span></div><div class="em-row"><span class="em-label">Where's the toilet?</span><span class="em-value em-highlight">Toire wa doko?</span></div><div class="em-row"><span class="em-label">I need a doctor</span><span class="em-value em-highlight">Isha ga hitsuyou</span></div><div class="em-row"><span class="em-label">How much?</span><span class="em-value em-highlight">Ikura desu ka?</span></div></div>
+    </div>
+    <div class="emergency-note"><p><strong>Pro tip:</strong> Screenshot the Emergency Quick Card page and save it to your camera roll before landing. Works with zero signal, zero data, and zero battery anxiety. The most important page in the Bible.</p></div>
+  </div>
+</section>
+
+<!-- ═══ PULL QUOTE ═══ -->
+<div class="pull-quote-wrap">
+  <div class="container">
+    <p class="pull-quote">The difference between a great Tokyo trip and a wasted one is 90% about knowing which streets to turn down. This Bible is that turn.</p>
+    <p class="pull-source">— The Philosophy Behind This Guide</p>
+  </div>
+</div>
+
+<!-- ═══ WHY UNIQUE ═══ -->
+<section class="section">
+  <div class="container">
+    <span class="section-label">§ 07 — Why This Guide</span>
+    <h2 class="section-title">Local Intel.<br><em>Global Taste.</em></h2>
+    <span class="red-line"></span>
+    <div class="standouts">
+      <div class="standout"><div class="standout-number">I</div><h3>Written By a Tokyo Insider</h3><p>Not AI-generated. Not scraped from TripAdvisor. A living document built through years on these streets — with all the unwritten context that only comes from actually being here, in 2026.</p></div>
+      <div class="standout"><div class="standout-number">II</div><h3>The Screenshot-Ready Emergency Card</h3><p>Emergency numbers, multilingual hospitals, credit card freeze hotlines, KOBAN locations, train lost-property contacts, and five survival Japanese phrases — all formatted for your phone's lock screen. Everything you need when signal is zero and panic is high.</p></div>
+      <div class="standout"><div class="standout-number">III</div><h3>Survival Intel Baked In</h3><p>Restroom stops, legal smoking zones, cash-only warnings, vegan detour routes, and dietary restriction flags are woven into every itinerary section — not relegated to footnotes at the back.</p></div>
+      <div class="standout"><div class="standout-number">IV</div><h3>Two Fully Sequenced Days</h3><p>Morning coffee → vinyl dig → streetwear run → hidden lunch → afternoon architecture → sweet pit stop → sunset bar → dinner → club. Both days routed to minimize walking time and maximize the density of quality moments.</p></div>
+      <div class="standout"><div class="standout-number">V</div><h3>Works Offline. No Signal Needed.</h3><p>Once downloaded, the Bible lives on your device. Subway basements, concrete club bunkers, venues with zero reception — it's always there. No subscription, no app, no data plan required.</p></div>
+      <div class="standout"><div class="standout-number">VI</div><h3>Dedicated: The Sweet Pilgrimage Chapter</h3><p>Tokyo's soufflé pancake scene is a genuine cultural phenomenon with no Western equivalent. This Bible is the only guide that maps it as its own dedicated chapter — with crepe routing, basque cheesecake labs, and the best French patisseries in the district.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ WHO IT'S FOR ═══ -->
+<section class="section">
+  <div class="container">
+    <span class="section-label">§ 08 — Who This Is For</span>
+    <h2 class="section-title">Your Crew.<br><em>Your Chapters.</em></h2>
+    <span class="red-line"></span>
+    <div class="for-grid">
+      <div class="for-card"><span class="for-emoji">👟</span><div class="for-label">Sneaker Heads</div></div>
+      <div class="for-card"><span class="for-emoji">🎵</span><div class="for-label">Vinyl Hunters</div></div>
+      <div class="for-card"><span class="for-emoji">🎧</span><div class="for-label">Music Producers</div></div>
+      <div class="for-card"><span class="for-emoji">🧥</span><div class="for-label">Streetwear Heads</div></div>
+      <div class="for-card"><span class="for-emoji">🌐</span><div class="for-label">Cultural Explorers</div></div>
+      <div class="for-card"><span class="for-emoji">🍜</span><div class="for-label">Food Pilgrims</div></div>
+      <div class="for-card"><span class="for-emoji">🍰</span><div class="for-label">Sweet Pilgrims</div></div>
+      <div class="for-card"><span class="for-emoji">🌿</span><div class="for-label">Vegan Travelers</div></div>
+      <div class="for-card"><span class="for-emoji">🏙️</span><div class="for-label">Design Tourists</div></div>
+      <div class="for-card"><span class="for-emoji">🌙</span><div class="for-label">Night Life Heads</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FINAL CTA ═══ -->
+<section class="final-cta" id="buy">
+  <div class="container">
+    <span class="tag" style="margin-bottom:2rem;display:inline-block">Ready?</span>
+    <h2>Own Tokyo.<br><em>Don't Just Visit It.</em></h2>
+    <p>$20 (Approx. ¥3,100). Instant download. One-time purchase. The price of a bowl of ramen buys you 140+ curated spots, 11 chapters, two fully sequenced days, four survival guides, and the Emergency Quick Card every Tokyo first-timer wishes they'd had.</p>
+    <div class="cta-group">
+      <div class="cta-buttons">
+        <a href="#" class="cta-primary" style="margin-top:0">GET THE BIBLE — $20 (¥3,100) →</a>
+        <a href="#" class="cta-secondary">Preview Sample Pages</a>
+      </div>
+      <div class="trust-badge">✦ Credit Card, Apple Pay, Google Pay secured via Stripe</div>
+    </div>
+    <span class="cta-note" style="display:block;margin-top:1.5rem">✦ PDF · Instant download · Works offline · Screenshot-ready Emergency Quick Card · 11 Chapters · 2026 Edition</span>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-logo">TOKYO CULTURE BIBLE · 2026</div>
+      <div class="footer-note">© 2026 · Digital Download · All Rights Reserved</div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
